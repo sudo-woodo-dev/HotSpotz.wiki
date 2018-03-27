@@ -1,3 +1,6 @@
 * [Homepage](https://wireframe.cc/VjSMuw)
 * [Login](https://wireframe.cc/PU1xaS)
 * [Profile](https://wireframe.cc/VjSMuw)
+* [Area](https://imgur.com/YEbLdrM)
+* [Register](https://imgur.com/lEKDqNo)
+* [Create Review](https://imgur.com/69eKu5D)
